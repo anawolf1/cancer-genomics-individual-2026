@@ -1,0 +1,18 @@
+caller	id	svtype	chrom1	pos1	chrom2	pos2	size	precise	support	tumor_alt	tumor_ref	tumor_af	normal_alt	tumor_gt	genes_bp1	genes_bp2	nearest_gene_bp1	nearest_gene_bp2	tsg_hit	cancer_gene_hit	cn_bp1	cn_bp2	artifact_flag	matched_other_caller
+delly	INV00000639	INV	chr1	25283643	chr1	25409778	126135	False	PE=8;SR=0	8	28	0.22	0	0/1	RHD,RSRP1	RHCE	RHD (0 kb)	RHCE (0 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	MantaBND:139517:0:1:0:0:0:0
+delly	DEL00006664	DEL	chr1	227894537	chr1	227990142	95605	True	PE=2;SR=4	5	45	0.10	0	0/0	-	-	WNT9A (24 kb)	WNT3A (17 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+delly	DEL00011429	DEL	chr2	117982086	chr2	117982198	113	True	PE=0;SR=6	6	26	0.19	0	0/1	CCDC93	CCDC93	CCDC93 (0 kb)	CCDC93 (0 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+delly	INV00046615	INV	chr9	83888038	chr9	85841988	1953950	False	PE=9;SR=0	9	9	0.50	0	0/1	KIF27	-	KIF27 (0 kb)	NAA35 (99 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+delly	DEL00047388	DEL	chr9	109523765	chr9	109524406	641	False	PE=5;SR=0	5	25	0.17	0	0/1	-	-	PTPN3 (25 kb)	PTPN3 (26 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+delly	DEL00080273	DEL	chr18	75858051	chr18	75858377	326	True	PE=2;SR=11	11	4	0.73	0	0/1	-	-	SMIM21 (430 kb)	SMIM21 (431 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+delly	BND00087831	BND	chr22	10754701	chr21	10452427		False	PE=11;SR=0	11	46	0.19	0	0/1	-	H2BFS	OR11H1 (4773 kb)	H2BFS (0 kb)	-	-	NA	4/2 (cf 0.234770858605036, TETRAPLOID)	chr21 acrocentric p-arm / centromere;chr22 acrocentric p-arm / centromere	-
+delly	BND00094334	BND	chr4_GL000008v2_random	5286	chr21	9246344		False	PE=26;SR=0	3	74	0.04	0	0/0	-	H2BFS	NA	H2BFS (0 kb)	-	-	NA	3/1 (cf 0.14527885664688, GAIN)	chr21 acrocentric p-arm / centromere;unplaced/alt contig	-
+manta	MantaBND:139517:0:1:0:0:0:0	BND(intra)	chr1	25283660	chr1	25409849	126189	False	SOMATICSCORE=49	7	33	0.17	0		RHD,RSRP1	RHCE	RHD (0 kb)	RHCE (0 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	INV00000639
+manta	MantaBND:42173:1:3:0:0:0:1	BND	chr1	30680250	chr9	129514661		False	SOMATICSCORE=41	6	36	0.14	0		-	-	MATN1 (31 kb)	NTMT1 (94 kb)	-	-	2/1 (cf 1, DIPLOID)	3/1 (cf 0.126487677606291, GAIN)	-	-
+manta	MantaDUP:TANDEM:141035:0:1:0:0:0	DUP	chr1	56719767	chr1	56719854	87	True	SOMATICSCORE=36	10	29	0.26	2		FYB2,PRKAA2	FYB2,PRKAA2	FYB2 (0 kb)	FYB2 (0 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+manta	MantaDEL:128779:0:0:0:0:0	DEL	chr2	60558713	chr2	60558768	55	True	SOMATICSCORE=31	8	22	0.27	10		BCL11A	BCL11A	BCL11A (4 kb)	BCL11A (4 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+manta	MantaDUP:TANDEM:137648:0:1:0:0:0	DUP	chr2	240037850	chr2	240037904	54	True	SOMATICSCORE=33	5	22	0.19	0		OR6B2,OR6B3	OR6B2,OR6B3	OR6B3 (7 kb)	OR6B3 (7 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+manta	MantaBND:59162:0:1:0:0:0:0	BND	chr3	87558390	chr19	4512571		True	SOMATICSCORE=44	8	116	0.06	0		-	PLIN4,PLIN5	POU1F1 (282 kb)	PLIN4 (0 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+manta	MantaBND:6:9573:9575:0:0:0:1	BND	chr7	92552093	chr16	64162393		False	SOMATICSCORE=30	5	26	0.16	0		FAM133B	-	FAM133B (9 kb)	CDH11 (781 kb)	-	-	2/1 (cf 1, DIPLOID)	2/1 (cf 1, DIPLOID)	-	-
+manta	MantaBND:13392:0:1:0:0:0:0	BND	chr8	49041532	chr12	16754820		True	SOMATICSCORE=40	9	141	0.06	0		-	-	PPDPFL (13 kb)	LMO3 (144 kb)	-	-	5/2 (cf 0.166697854016081, AMP)	5/1 (cf 0.250817084580839, AMP)	-	-
+manta	MantaBND:152452:0:1:0:0:0:1	BND(intra)	chr9	65285735	chr9	65735690	449955	False	SOMATICSCORE=42	7	30	0.19	0		FOXD4L5	CBWD5,FOXD4L4	FOXD4L5 (1 kb)	FOXD4L4 (1 kb)	-	-	4/2 (cf 0.13311382573263, TETRAPLOID)	4/2 (cf 0.13311382573263, TETRAPLOID)	chr9 pericentromeric segmental duplications	-

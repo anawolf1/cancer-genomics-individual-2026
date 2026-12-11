@@ -1,0 +1,21 @@
+# Large data and cluster outputs stay on the cluster
+results/
+logs/
+*.bam
+*.bai
+*.cram
+*.bcf
+*.bcf.csi
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.snp_pileup.gz
+*.sif
+*.img
+
+# R / OS
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+.DS_Store
