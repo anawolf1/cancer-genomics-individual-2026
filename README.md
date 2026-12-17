@@ -39,6 +39,7 @@ All paths are set in `scripts/config.sh`. Run the scripts from the repository ro
 | `04_sv_summary.sh` | Combined table, counts per caller and type | bcftools 1.12 | Input for the comparison |
 | `05_facets.sh` | Allele-specific copy number, purity, ploidy | FACETS 0.6.0 (facets-suite) | Purity and ploidy are needed to interpret copy number, allele fractions and clonality |
 | `06_wally_plots.sh` | Read-level views of selected SVs (optional) | wally | Visual check of breakpoint support |
+| `07_tp53_check.sh` | TP53 mutations in the course SNV calls, read support, VEP annotation | bcftools 1.12, VEP (`vep.sif`) | Interprets the 17p copy-neutral LOH (two-hit inactivation) |
 | `analysis/annotate_svs.py` | Merge BND mates, read support, genes, copy number at breakpoints, Delly/Manta matching, artifact flags | Python 3 | Interpretation table `analysis/sv_events_annotated.tsv` |
 | `analysis/plot_sv_cn.py` | Genome-wide copy-number + SV figure | Python 3, matplotlib | `figures/sv_cn_overview.png` |
 

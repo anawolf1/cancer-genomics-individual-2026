@@ -1,6 +1,7 @@
 # Large data and cluster outputs stay on the cluster
 results/
 logs/
+REPORT.md
 *.bam
 *.bai
 *.cram
