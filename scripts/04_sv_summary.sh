@@ -9,9 +9,9 @@
 #SBATCH --error=logs/sv_summary_%j.err
 
 # Step 04 - Tabulate somatic PASS SVs from both callers into one flat table
-# (caller, chrom, pos, end/mate, type, length) for comparison in R.
+# (caller, chrom, pos, end/mate, type, length) for comparison in Python.
 # Delly writes translocations as SVTYPE=BND with CHR2/POS2; Manta writes BND
-# records with the mate position in ALT - both are kept as-is for the R step.
+# records with the mate position in ALT - both are kept as-is for annotate_svs.py.
 
 set -euo pipefail
 source "${SLURM_SUBMIT_DIR:-.}/scripts/config.sh"
